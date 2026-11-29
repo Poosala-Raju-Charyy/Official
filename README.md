@@ -3,6 +3,7 @@
   _Facebook_: www.facebook.com/poosala.raju.3 <br/>
   _Instagram_: @prajuchary05 <br/>
   _Threads_: @prajuchary05 <br/>  
+  Support Developer: https://buymeacoffee.com/poosalaraju
   <p>----------------------------------------------------------------------------------------------------------------</p>
 
 <div>Updated On: November 5, 2026 10:00 AM</div>
